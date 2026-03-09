@@ -17,7 +17,3 @@ final GoRouter appRouter = GoRouter(
     ),
   ],
 );
-
-// chandan@herody.in
-// raj@herody.in
-// swaroop@herody.in
